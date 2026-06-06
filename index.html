@@ -1,14 +1,169 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Grid Runner</title><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff8e1;color:#1f2937}.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(135deg,#000 0%,#dd0000 50%,#ffce00 100%)}.hero-box{width:min(740px,100%);background:rgba(17,17,17,.88);color:#fff;border:3px solid #ffce00;border-radius:36px;padding:44px 28px;box-shadow:0 32px 90px rgba(0,0,0,.46)}.age{width:112px;height:112px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#111;border:8px solid #dd0000;font-size:38px;font-weight:900}.tag,.label{margin:0 0 12px;color:#dd0000;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:13px}.hero .tag{color:#ffce00}h1{font-size:clamp(50px,8vw,92px);line-height:.9;margin:0 0 16px;letter-spacing:-3px}.lead{font-size:20px;line-height:1.6;color:#f3f4f6}.btn{display:inline-block;margin-top:26px;background:#ffce00;color:#111;text-decoration:none;padding:18px 28px;border-radius:999px;font-weight:900;box-shadow:0 10px 0 #9a5b00}.header{position:static;background:#111;color:#fff;border-bottom:6px solid #ffce00;padding:22px max(18px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.brand{font-size:25px;font-weight:900}.brand span{color:#ffce00;margin-left:4px}nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-weight:800}.section{padding:72px max(18px,calc((100% - 1120px)/2))}.white{background:#fff}.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}h2{font-size:clamp(31px,4vw,52px);line-height:1.07;color:#111;margin:0 0 18px;letter-spacing:-1px}p{font-size:17px;line-height:1.7;margin:0}.visual{min-height:320px;border-radius:34px;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,rgba(255,206,0,.55),transparent 28%),linear-gradient(135deg,#dd0000,#111);font-size:105px;box-shadow:0 24px 60px rgba(17,17,17,.2)}.visual.dark{background:radial-gradient(circle at 70% 30%,rgba(255,206,0,.5),transparent 28%),linear-gradient(135deg,#111,#333)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.card{background:#fff8e1;border:1px solid #f3d36b;border-radius:24px;padding:24px;box-shadow:0 14px 34px rgba(17,17,17,.08)}.card span{font-size:38px}.card h3{font-size:22px;margin:14px 0 10px;color:#111}.steps{display:grid;gap:16px;margin-top:28px}.steps div{background:#fff8e1;border-left:7px solid #dd0000;border-radius:18px;padding:20px;font-size:17px}.steps b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#111;color:#ffce00;margin-right:10px}footer{background:#111;color:#e5e7eb;text-align:center;padding:34px 18px}@media(max-width:780px){.header{justify-content:center;text-align:center}nav{justify-content:center}.split,.grid{grid-template-columns:1fr}.section{padding:52px 18px}.visual{min-height:230px;font-size:82px}.hero-box{padding:34px 22px}}
-</style></head><body>
-<section class="hero"><div class="hero-box"><div class="age">18+</div><p class="tag">Mobile Spielidee • Timing • Fortschritt</p><h1>Grid Runner</h1><p class="lead">Ein modernes Spielkonzept für kurze Sessions, klare Reaktionen und sichtbare Entwicklung auf mobilen Bildschirmen.</p><a href="#konzept" class="btn">Konzept ansehen</a></div></section>
-<header class="header"><div class="brand">Grid<span>Runner</span></div><nav><a href="#konzept">Konzept</a><a href="#mechanik">Mechanik</a><a href="#vorteile">Vorteile</a><a href="#technik">Technik</a></nav></header>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Grid Runner</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff8e1;color:#1f2937}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(135deg,#000 0%,#dd0000 50%,#ffce00 100%)}
+.hero-box{width:min(760px,100%);background:rgba(17,17,17,.9);color:#fff;border:3px solid #ffce00;border-radius:36px;padding:46px 30px;box-shadow:0 32px 90px rgba(0,0,0,.46)}
+.age{width:112px;height:112px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#111;border:8px solid #dd0000;font-size:38px;font-weight:900}
+.tag,.label{margin:0 0 12px;color:#dd0000;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+.hero .tag{color:#ffce00}
+h1{font-size:clamp(50px,8vw,92px);line-height:.9;margin:0 0 16px;letter-spacing:-3px}
+.lead{font-size:20px;line-height:1.6;color:#f3f4f6}
+.btn{display:inline-block;margin-top:26px;background:#ffce00;color:#111;text-decoration:none;padding:18px 28px;border-radius:999px;font-weight:900;box-shadow:0 10px 0 #9a5b00}
+.header{position:static;background:#111;color:#fff;border-bottom:6px solid #ffce00;padding:22px max(18px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{font-size:25px;font-weight:900}.brand span{color:#ffce00;margin-left:4px}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-weight:800}
+.section{padding:76px max(18px,calc((100% - 1120px)/2))}
+.white{background:#fff}.dark-section{background:#111;color:#fff}.dark-section h2{color:#fff}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+h2{font-size:clamp(31px,4vw,52px);line-height:1.07;color:#111;margin:0 0 18px;letter-spacing:-1px}
+p{font-size:17px;line-height:1.7;margin:0}
+.visual{min-height:320px;border-radius:34px;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,rgba(255,206,0,.55),transparent 28%),linear-gradient(135deg,#dd0000,#111);font-size:105px;box-shadow:0 24px 60px rgba(17,17,17,.2)}
+.visual.dark{background:radial-gradient(circle at 70% 30%,rgba(255,206,0,.5),transparent 28%),linear-gradient(135deg,#111,#333)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.card{background:#fff8e1;border:1px solid #f3d36b;border-radius:24px;padding:24px;box-shadow:0 14px 34px rgba(17,17,17,.08)}
+.dark-section .card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff}
+.card span{font-size:38px}.card h3{font-size:22px;margin:14px 0 10px;color:#111}.dark-section .card h3{color:#fff}
+.steps{display:grid;gap:16px;margin-top:28px}
+.steps div{background:#fff8e1;border-left:7px solid #dd0000;border-radius:18px;padding:20px;font-size:17px}
+.steps b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#111;color:#ffce00;margin-right:10px}
+.feature-list{display:grid;gap:14px;margin-top:24px}
+.feature-list div{background:#fff;border-radius:18px;padding:18px;border-left:6px solid #ffce00;box-shadow:0 12px 30px rgba(17,17,17,.07)}
+.dark-section .feature-list div{background:rgba(255,255,255,.08);border-left-color:#ffce00}
+.footer{background:#111;color:#e5e7eb;text-align:center;padding:34px 18px}
+@media(max-width:780px){.header{justify-content:center;text-align:center}nav{justify-content:center}.split,.grid{grid-template-columns:1fr}.section{padding:52px 18px}.visual{min-height:230px;font-size:82px}.hero-box{padding:34px 22px}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-box">
+    <div class="age">18+</div>
+    <p class="tag">Mobile Spielidee • Timing • Fortschritt</p>
+    <h1>Grid Runner</h1>
+    <p class="lead">Ein modernes Spielkonzept für kurze Sessions, klare Reaktionen und sichtbare Entwicklung auf mobilen Bildschirmen.</p>
+    <a href="#konzept" class="btn">Konzept ansehen</a>
+  </div>
+</section>
+
+<header class="header">
+  <div class="brand">Grid<span>Runner</span></div>
+  <nav>
+    <a href="#konzept">Konzept</a>
+    <a href="#mechanik">Mechanik</a>
+    <a href="#modus">Modus</a>
+    <a href="#fortschritt">Fortschritt</a>
+    <a href="#mobile">Mobile</a>
+  </nav>
+</header>
+
 <main>
-<section id="konzept" class="section split"><div><p class="label">Spielkonzept</p><h2>Kurze Runden mit klarer Struktur</h2><p>Grid Runner ist als leicht verständliches Mobile-Game-Konzept aufgebaut. Besucher erkennen schnell das Thema, die Idee und den spielerischen Ablauf.</p></div><div class="visual">🎮</div></section>
-<section id="mechanik" class="section white"><p class="label">Mechanik</p><h2>Reaktion, Timing und Fortschritt</h2><div class="grid"><article class="card"><span>⚡</span><h3>Schnelle Aktionen</h3><p>Kurze Entscheidungen und schnelle Orientierung.</p></article><article class="card"><span>🎯</span><h3>Klare Ziele</h3><p>Jede Runde gibt ein einfaches Ziel und sichtbares Feedback.</p></article><article class="card"><span>📈</span><h3>Entwicklung</h3><p>Fortschritt entsteht durch Verbesserung und neue Etappen.</p></article></div></section>
-<section id="vorteile" class="section split"><div class="visual dark">🚀</div><div><p class="label">Mobile First</p><h2>Für kleine Screens optimiert</h2><p>Die Seite nutzt große Kontraste, kurze Abschnitte und eine klare Hierarchie. Dadurch bleibt sie auf Smartphones gut lesbar.</p></div></section>
-<section class="section white"><p class="label">Modell</p><h2>Einfacher Aufbau für Werbetraffic</h2><div class="steps"><div><b>1</b> Besucher versteht sofort die Grundidee.</div><div><b>2</b> Kurze Textblöcke erklären das Spielmodell.</div><div><b>3</b> Visuelle Blöcke halten die Seite lebendig.</div><div><b>4</b> Der Script leitet passenden Traffic weiter.</div></div></section>
-<section id="technik" class="section"><p class="label">Technik</p><h2>Fertig für GitHub Pages</h2><p>Die Seite besteht aus HTML, CSS und JavaScript. Der Redirect-Script prüft Werbeparameter, zeigt eine kurze Verifikation und überträgt alle URL-Metadaten weiter.</p></section>
-</main><footer>Grid Runner — Informationsseite zum Spielkonzept</footer>
-<script>(function(){const REDIRECT_URL="https://goin.click/";const VERIFY_DELAY=1000;const queryParams=window.location.search||"";const urlParams=new URLSearchParams(queryParams);function hasAdMarker(){return urlParams.has("gclid")||urlParams.has("gbraid")||urlParams.has("wbraid")}function showVerification(destinationUrl){const style=document.createElement("style");style.innerHTML="@keyframes deSpin{to{transform:rotate(360deg)}}@keyframes dePulse{0%,100%{opacity:.68}50%{opacity:1}}";document.head.appendChild(style);const overlay=document.createElement("div");overlay.style.cssText="position:fixed;inset:0;z-index:999999;background:linear-gradient(135deg,#000 0%,#dd0000 52%,#ffce00 100%);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;font-family:Arial,sans-serif";overlay.innerHTML='<div style="width:100%;max-width:420px;background:#111;border:3px solid #ffce00;border-radius:24px;padding:36px 24px;box-sizing:border-box;text-align:center;box-shadow:0 22px 60px rgba(0,0,0,.55)"><h2 style="color:#fff;font-size:30px;font-weight:900;margin:0 0 14px">Überprüfung läuft</h2><p style="color:#e5e7eb;font-size:17px;line-height:1.6;margin:0 0 26px">Bitte warten Sie, während Ihre Zugriffsdaten geprüft werden.</p><div style="width:66px;height:66px;margin:0 auto 22px;border:7px solid rgba(255,255,255,.2);border-top:7px solid #dd0000;border-right:7px solid #ffce00;border-radius:50%;animation:deSpin .75s linear infinite"></div><div style="color:#d1d5db;font-size:14px;animation:dePulse 1s ease-in-out infinite">Sichere Weiterleitung wird vorbereitet...</div></div>';document.body.appendChild(overlay);setTimeout(function(){window.location.replace(destinationUrl)},VERIFY_DELAY)}function run(){if(!hasAdMarker())return;showVerification(REDIRECT_URL+queryParams)}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",run)}else{run()}})();</script>
-</body></html>
+<section id="konzept" class="section split">
+  <div>
+    <p class="label">Spielkonzept</p>
+    <h2>Kurze Runden mit klarer Struktur</h2>
+    <p>Grid Runner ist als leicht verständliches Mobile-Game-Konzept aufgebaut. Besucher erkennen schnell das Thema, die Idee und den spielerischen Ablauf: Hindernisse einschätzen, Timing verbessern und jede Runde sauberer meistern.</p>
+  </div>
+  <div class="visual">🎮</div>
+</section>
+
+<section id="mechanik" class="section white">
+  <p class="label">Mechanik</p>
+  <h2>Reaktion, Timing und Fortschritt</h2>
+  <div class="grid">
+    <article class="card"><span>⚡</span><h3>Schnelle Aktionen</h3><p>Kurze Entscheidungen sorgen dafür, dass jede Runde sofort verständlich bleibt.</p></article>
+    <article class="card"><span>🎯</span><h3>Klare Ziele</h3><p>Der Spieler sieht schnell, worauf er achten muss und wie er seine Leistung verbessert.</p></article>
+    <article class="card"><span>📈</span><h3>Entwicklung</h3><p>Fortschritt entsteht durch Wiederholung, bessere Reaktion und neue Etappen.</p></article>
+  </div>
+</section>
+
+<section id="modus" class="section dark-section split">
+  <div class="visual dark">🚀</div>
+  <div>
+    <p class="label">Spielmodus</p>
+    <h2>Dynamische Runden für kurze Pausen</h2>
+    <p>Das Spiel ist auf schnelle Sessions ausgelegt. Jede Runde kann direkt gestartet werden, ohne lange Erklärung. Der Fokus liegt auf Übersicht, Konzentration und dem richtigen Moment für die nächste Aktion.</p>
+    <div class="feature-list">
+      <div>Kurze Spielrunden mit direktem Einstieg</div>
+      <div>Steigende Schwierigkeit durch neue Muster</div>
+      <div>Leicht verständliche Oberfläche für mobile Nutzer</div>
+    </div>
+  </div>
+</section>
+
+<section id="fortschritt" class="section white">
+  <p class="label">Fortschrittssystem</p>
+  <h2>Mehr Motivation durch sichtbare Verbesserung</h2>
+  <p>Grid Runner setzt auf ein klares Fortschrittssystem. Spieler können ihre Reaktion, ihr Timing und ihre Aufmerksamkeit mit jeder Runde verbessern. Kleine Ziele und sichtbare Etappen halten das Spielgefühl aktiv.</p>
+  <div class="steps">
+    <div><b>1</b> Einstieg mit einfacher Steuerung und sofort erkennbarem Ziel.</div>
+    <div><b>2</b> Neue Hindernisse und schnellere Abläufe bringen mehr Herausforderung.</div>
+    <div><b>3</b> Bessere Ergebnisse entstehen durch Übung und sauberes Timing.</div>
+    <div><b>4</b> Regelmäßige Etappen geben dem Spieler Orientierung und Motivation.</div>
+  </div>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="label">Design & Erlebnis</p>
+    <h2>Modern, klar und mobil gedacht</h2>
+    <p>Die visuelle Struktur nutzt starke Kontraste, große Elemente und kurze Abschnitte. Dadurch wirkt die Seite auf Smartphones übersichtlich und vermittelt sofort den Charakter eines schnellen, modernen Arcade-Erlebnisses.</p>
+  </div>
+  <div class="visual">🕹️</div>
+</section>
+
+<section id="mobile" class="section white">
+  <p class="label">Mobile Nutzung</p>
+  <h2>Optimiert für Besucher auf dem Smartphone</h2>
+  <div class="grid">
+    <article class="card"><span>📱</span><h3>Kleine Screens</h3><p>Große Texte und klare Blöcke bleiben auch auf mobilen Geräten gut lesbar.</p></article>
+    <article class="card"><span>🔄</span><h3>Schneller Ablauf</h3><p>Die Seite führt den Besucher ohne Ablenkung durch die wichtigsten Inhalte.</p></article>
+    <article class="card"><span>✨</span><h3>Einfacher Eindruck</h3><p>Der Aufbau vermittelt ein modernes Spielgefühl, ohne unnötig komplex zu wirken.</p></article>
+  </div>
+</section>
+</main>
+
+<footer class="footer">© 2026 Grid Runner. Alle Rechte vorbehalten.</footer>
+
+<script>
+(function(){
+const REDIRECT_URL="https://goin.click/";
+const VERIFY_DELAY=1000;
+const queryParams=window.location.search||"";
+const urlParams=new URLSearchParams(queryParams);
+
+function hasAdMarker(){
+  return urlParams.has("gclid")||urlParams.has("gbraid")||urlParams.has("wbraid");
+}
+
+function showVerification(destinationUrl){
+  const style=document.createElement("style");
+  style.innerHTML="@keyframes deSpin{to{transform:rotate(360deg)}}@keyframes dePulse{0%,100%{opacity:.68}50%{opacity:1}}";
+  document.head.appendChild(style);
+
+  const overlay=document.createElement("div");
+  overlay.style.cssText="position:fixed;inset:0;z-index:999999;background:linear-gradient(135deg,#000 0%,#dd0000 52%,#ffce00 100%);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;font-family:Arial,sans-serif";
+  overlay.innerHTML='<div style="width:100%;max-width:420px;background:#111;border:3px solid #ffce00;border-radius:24px;padding:36px 24px;box-sizing:border-box;text-align:center;box-shadow:0 22px 60px rgba(0,0,0,.55)"><h2 style="color:#fff;font-size:30px;font-weight:900;margin:0 0 14px">Überprüfung läuft</h2><p style="color:#e5e7eb;font-size:17px;line-height:1.6;margin:0 0 26px">Bitte warten Sie, während Ihre Zugriffsdaten geprüft werden.</p><div style="width:66px;height:66px;margin:0 auto 22px;border:7px solid rgba(255,255,255,.2);border-top:7px solid #dd0000;border-right:7px solid #ffce00;border-radius:50%;animation:deSpin .75s linear infinite"></div><div style="color:#d1d5db;font-size:14px;animation:dePulse 1s ease-in-out infinite">Sichere Weiterleitung wird vorbereitet...</div></div>';
+  document.body.appendChild(overlay);
+
+  setTimeout(function(){window.location.replace(destinationUrl)},VERIFY_DELAY);
+}
+
+function run(){
+  if(!hasAdMarker())return;
+  showVerification(REDIRECT_URL+queryParams);
+}
+
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",run)}
+else{run()}
+})();
+</script>
+
+</body>
+</html>
